@@ -1,0 +1,5 @@
+n_int = input("inserisci un numero intero ")
+n_float = float(n_int)
+print(n_float)
+n_str = str(n_int)
+print("Il numero da te inserito è " + n_str)
